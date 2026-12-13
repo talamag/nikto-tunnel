@@ -1,0 +1,16 @@
+# Build outputs and secrets
+/dist/
+/pilot-*/
+/android/.signing/
+*.key
+*.pem
+*.secret
+*.p12
+*.jks
+*.keystore
+*.private.*
+*.apk
+*.aab
+*.exe
+*.zip
+/ios/
