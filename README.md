@@ -1,6 +1,6 @@
 # Nikto Tunnel
 
-**An experimental TCP-over-HTTPS tunnel prototype with a local SOCKS5 proxy, a Go relay, and Android and iOS clients.**
+**An experimental TCP-over-HTTPS tunnel prototype with a local SOCKS5 proxy, a Go relay, and an Android client.**
 
 Nikto Tunnel is intended to help people maintain access to the open internet in countries where authorities restrict information and violate fundamental human rights. It explores carrying selected TCP connections through an HTTPS relay when direct access is blocked or unreliable. The client exposes a local SOCKS5 endpoint. The project includes two transport modes, diagnostic commands, and tests for connection handling and retries.
 
@@ -41,6 +41,7 @@ Do not commit relay keys, TLS private keys, Android signing files, production en
 ## License
 
 The project source is dedicated to the public domain under CC0 1.0 Universal. See LICENSE.
+
 
 
 
